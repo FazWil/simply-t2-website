@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f9fc">
-  <meta name="description" content="Simply T2 provides approachable Canadian corporate tax preparation for small businesses and organizations.">
-  <title>Simply T2 | Corporate tax filing, made simple</title>
+  <meta name="description" content="Simply T2 provides approachable Canadian corporate tax preparation for small businesses and organizations." data-i18n-meta="meta_description">
+  <title data-i18n-title="page_title">Simply T2 | Corporate tax filing, made simple</title>
   <style>
     :root {
       color-scheme: light;
@@ -45,6 +45,8 @@
     .nav-links { display: flex; align-items: center; gap: 30px; color: #536a7c; font-size: 14px; font-weight: 650; }
     .nav-links a { text-decoration: none; }
     .nav-links a:hover { color: var(--teal); }
+    .lang-toggle { border: 1px solid #cbdde5; border-radius: 999px; padding: 9px 13px; color: var(--navy); background: white; font: inherit; font-size: 12px; font-weight: 800; cursor: pointer; }
+    .lang-toggle:hover { border-color: var(--teal); color: var(--teal); }
     .nav-cta, .button {
       display: inline-flex; align-items: center; justify-content: center; border-radius: 999px;
       padding: 12px 20px; font-size: 14px; font-weight: 750; text-decoration: none;
@@ -149,9 +151,10 @@
         <span><span class="brand-name">Simply <span>T2</span></span><span class="brand-caption">CORPORATE TAX SERVICES</span></span>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#services">Services</a>
-        <a href="#how-it-works">How it works</a>
-        <a class="nav-cta" href="#services">Explore services</a>
+        <button class="lang-toggle" id="language-toggle" type="button" aria-label="Passer en français" lang="fr">FR</button>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#how-it-works" data-i18n="nav_how">How it works</a>
+        <a class="nav-cta" href="#services" data-i18n="nav_explore">Explore services</a>
       </nav>
     </div>
   </header>
@@ -160,28 +163,28 @@
     <section class="hero">
       <div class="shell hero-grid">
         <div>
-          <div class="eyebrow">Canadian tax preparation</div>
-          <h1>Corporate tax filing, <span>made simple.</span></h1>
-          <p class="hero-copy">Corporate tax preparation for Canadian small businesses and organizations. Clear guidance, a straightforward process, and support that keeps the paperwork feeling manageable.</p>
+          <div class="eyebrow" data-i18n="eyebrow_canada">Canadian tax preparation</div>
+          <h1 data-i18n-html="hero_title">Corporate tax filing, <span>made simple.</span></h1>
+          <p class="hero-copy" data-i18n="hero_copy">Corporate tax preparation for Canadian small businesses and organizations. Clear guidance, a straightforward process, and support that keeps the paperwork feeling manageable.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#services">Explore our services <span aria-hidden="true">&nbsp;→</span></a>
-            <a class="button button-secondary" href="#how-it-works">See how it works</a>
+            <a class="button button-primary" href="#services" data-i18n-html="hero_cta">Explore our services <span aria-hidden="true">&nbsp;→</span></a>
+            <a class="button button-secondary" href="#how-it-works" data-i18n="hero_how">See how it works</a>
           </div>
-          <div class="trust-note"><span class="trust-dot" aria-hidden="true"></span> Straightforward support for Canadian organizations</div>
+          <div class="trust-note"><span class="trust-dot" aria-hidden="true"></span> <span data-i18n="trust_note">Straightforward support for Canadian organizations</span></div>
         </div>
         <div class="visual" aria-label="Illustration of an organized tax filing checklist">
           <div class="orbit" aria-hidden="true"></div>
-          <div class="float-chip chip-one">Canada-wide focus</div>
+          <div class="float-chip chip-one" data-i18n="chip_canada">Canada-wide focus</div>
           <div class="filing-card">
-            <div class="card-top"><span>YOUR FILING CHECKLIST</span><span class="mini-mark">T2</span></div>
-            <h2>A clearer way forward.</h2>
-            <p>Organized steps. Helpful guidance.</p>
+            <div class="card-top"><span data-i18n="checklist">YOUR FILING CHECKLIST</span><span class="mini-mark">T2</span></div>
+            <h2 data-i18n="card_title">A clearer way forward.</h2>
+            <p data-i18n="card_copy">Organized steps. Helpful guidance.</p>
             <div class="progress" aria-hidden="true"><span></span></div>
-            <div class="check-row"><span class="check" aria-hidden="true">✓</span> Understand your filing needs</div>
-            <div class="check-row"><span class="check" aria-hidden="true">✓</span> Gather the right information</div>
-            <div class="check-row"><span class="check" aria-hidden="true">✓</span> Prepare for review</div>
+            <div class="check-row"><span class="check" aria-hidden="true">✓</span> <span data-i18n="check1">Understand your filing needs</span></div>
+            <div class="check-row"><span class="check" aria-hidden="true">✓</span> <span data-i18n="check2">Gather the right information</span></div>
+            <div class="check-row"><span class="check" aria-hidden="true">✓</span> <span data-i18n="check3">Prepare for review</span></div>
           </div>
-          <div class="float-chip chip-two">Small-business friendly</div>
+          <div class="float-chip chip-two" data-i18n="chip_small">Small-business friendly</div>
         </div>
       </div>
     </section>
@@ -189,30 +192,30 @@
     <section class="section section-white" id="services">
       <div class="shell">
         <div class="section-heading">
-          <div class="eyebrow">What we help with</div>
-          <h2>Tax services, without the guesswork.</h2>
-          <p>Support for common Canadian corporate and organization filing needs, with the right service matched to the right entity and filing period.</p>
+          <div class="eyebrow" data-i18n="services_eyebrow">What we help with</div>
+          <h2 data-i18n="services_title">Tax services, without the guesswork.</h2>
+          <p data-i18n="services_copy">Support for common Canadian corporate and organization filing needs, with the right service matched to the right entity and filing period.</p>
         </div>
         <div class="service-grid">
           <article class="service">
             <div class="service-icon" aria-hidden="true">T2</div>
-            <h3>Federal T2 corporate returns</h3>
-            <p>Preparation support for Canadian corporations, including nil returns where the corporation has no activity to report, subject to eligibility and review.</p>
+            <h3 data-i18n="service_t2_title">Federal T2 corporate returns</h3>
+            <p data-i18n="service_t2_copy">Preparation support for Canadian corporations, including nil returns where the corporation has no activity to report, subject to eligibility and review.</p>
           </article>
           <article class="service">
             <div class="service-icon" aria-hidden="true">QC</div>
-            <h3>Quebec CO-17 returns</h3>
-            <p>Corporate income tax return preparation support for businesses with Quebec filing requirements.</p>
+            <h3 data-i18n="service_co17_title">Quebec CO-17 returns</h3>
+            <p data-i18n="service_co17_copy">Corporate income tax return preparation support for businesses with Quebec filing requirements.</p>
           </article>
           <article class="service">
             <div class="service-icon" aria-hidden="true">T3010</div>
-            <h3>Registered charity T3010</h3>
-            <p>Preparation support for the CRA Registered Charity Information Return and its related reporting requirements.</p>
+            <h3 data-i18n="service_t3010_title">Registered charity T3010</h3>
+            <p data-i18n="service_t3010_copy">Preparation support for the CRA Registered Charity Information Return and its related reporting requirements.</p>
           </article>
           <article class="service">
             <div class="service-icon" aria-hidden="true">QC</div>
-            <h3>Quebec charity TP-985.22-V</h3>
-            <p>Preparation support for the Quebec registered charity information return, where applicable.</p>
+            <h3 data-i18n="service_tp_title">Quebec charity TP-985.22-V</h3>
+            <p data-i18n="service_tp_copy">Preparation support for the Quebec registered charity information return, where applicable.</p>
           </article>
         </div>
       </div>
@@ -221,14 +224,14 @@
     <section class="section" id="how-it-works">
       <div class="shell">
         <div class="section-heading">
-          <div class="eyebrow">A simpler process</div>
-          <h2>Know what comes next.</h2>
-          <p>A clear, guided approach designed to make tax preparation easier to understand.</p>
+          <div class="eyebrow" data-i18n="process_eyebrow">A simpler process</div>
+          <h2 data-i18n="process_title">Know what comes next.</h2>
+          <p data-i18n="process_copy">A clear, guided approach designed to make tax preparation easier to understand.</p>
         </div>
         <div class="how-grid">
-          <div class="step"><div class="step-num">01 / UNDERSTAND</div><h3>Start with your organization</h3><p>Identify your entity type, jurisdiction, filing period, and the return or service you need.</p></div>
-          <div class="step"><div class="step-num">02 / PREPARE</div><h3>Gather and organize</h3><p>Work through a focused information and document checklist for your filing.</p></div>
-          <div class="step"><div class="step-num">03 / REVIEW</div><h3>Prepare for completion</h3><p>Your information is organized for preparation and review, with questions clarified along the way.</p></div>
+          <div class="step"><div class="step-num" data-i18n="step1_num">01 / UNDERSTAND</div><h3 data-i18n="step1_title">Start with your organization</h3><p data-i18n="step1_copy">Identify your entity type, jurisdiction, filing period, and the return or service you need.</p></div>
+          <div class="step"><div class="step-num" data-i18n="step2_num">02 / PREPARE</div><h3 data-i18n="step2_title">Gather and organize</h3><p data-i18n="step2_copy">Work through a focused information and document checklist for your filing.</p></div>
+          <div class="step"><div class="step-num" data-i18n="step3_num">03 / REVIEW</div><h3 data-i18n="step3_title">Prepare for completion</h3><p data-i18n="step3_copy">Your information is organized for preparation and review, with questions clarified along the way.</p></div>
         </div>
       </div>
     </section>
@@ -236,9 +239,9 @@
     <section class="section">
       <div class="shell">
         <div class="closing">
-          <h2>Make your next filing feel simpler.</h2>
-          <p>Explore the filing services we are building around the needs of Canadian small businesses and organizations.</p>
-          <a class="button" href="#services">View services <span aria-hidden="true">&nbsp;→</span></a>
+          <h2 data-i18n="closing_title">Make your next filing feel simpler.</h2>
+          <p data-i18n="closing_copy">Explore the filing services we are building around the needs of Canadian small businesses and organizations.</p>
+          <a class="button" href="#services" data-i18n-html="closing_cta">View services <span aria-hidden="true">&nbsp;→</span></a>
         </div>
       </div>
     </section>
@@ -246,11 +249,106 @@
 
   <footer>
     <div class="shell footer-inner">
-      <div><div class="footer-brand">Simply T2</div><div>Corporate Tax Services</div></div>
-      <div>© <span id="year">2026</span> Simply T2. All rights reserved.</div>
+      <div><div class="footer-brand">Simply T2</div><div data-i18n="footer_tagline">Corporate Tax Services</div></div>
+      <div>© <span id="year">2026</span> Simply T2. <span data-i18n="rights">All rights reserved.</span></div>
     </div>
-    <div class="shell disclaimer">Simply T2 is a tax preparation service concept. Service availability, eligibility, filing deadlines, authorization, and electronic submission capabilities must be confirmed before engagement. Publication of this website does not imply that tax returns can currently be submitted electronically through this site.</div>
+    <div class="shell disclaimer" data-i18n="disclaimer">Simply T2 is a tax preparation service concept. Service availability, eligibility, filing deadlines, authorization, and electronic submission capabilities must be confirmed before engagement. Publication of this website does not imply that tax returns can currently be submitted electronically through this site.</div>
   </footer>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script>
+    const translations = {
+      en: {
+        page_title: "Simply T2 | Corporate tax filing, made simple",
+        meta_description: "Simply T2 provides approachable Canadian corporate tax preparation for small businesses and organizations.",
+        nav_services: "Services", nav_how: "How it works", nav_explore: "Explore services",
+        eyebrow_canada: "Canadian tax preparation",
+        hero_title: "Corporate tax filing, <span>made simple.</span>",
+        hero_copy: "Corporate tax preparation for Canadian small businesses and organizations. Clear guidance, a straightforward process, and support that keeps the paperwork feeling manageable.",
+        hero_cta: "Explore our services <span aria-hidden=\"true\">&nbsp;→</span>", hero_how: "See how it works",
+        trust_note: "Straightforward support for Canadian organizations", chip_canada: "Canada-wide focus",
+        checklist: "YOUR FILING CHECKLIST", card_title: "A clearer way forward.", card_copy: "Organized steps. Helpful guidance.",
+        check1: "Understand your filing needs", check2: "Gather the right information", check3: "Prepare for review", chip_small: "Small-business friendly",
+        services_eyebrow: "What we help with", services_title: "Tax services, without the guesswork.",
+        services_copy: "Support for common Canadian corporate and organization filing needs, with the right service matched to the right entity and filing period.",
+        service_t2_title: "Federal T2 corporate returns",
+        service_t2_copy: "Preparation support for Canadian corporations, including nil returns where the corporation has no activity to report, subject to eligibility and review.",
+        service_co17_title: "Quebec CO-17 returns",
+        service_co17_copy: "Corporate income tax return preparation support for businesses with Quebec filing requirements.",
+        service_t3010_title: "Registered charity T3010",
+        service_t3010_copy: "Preparation support for the CRA Registered Charity Information Return and its related reporting requirements.",
+        service_tp_title: "Quebec charity TP-985.22-V",
+        service_tp_copy: "Preparation support for the Quebec registered charity information return, where applicable.",
+        process_eyebrow: "A simpler process", process_title: "Know what comes next.",
+        process_copy: "A clear, guided approach designed to make tax preparation easier to understand.",
+        step1_num: "01 / UNDERSTAND", step1_title: "Start with your organization",
+        step1_copy: "Identify your entity type, jurisdiction, filing period, and the return or service you need.",
+        step2_num: "02 / PREPARE", step2_title: "Gather and organize",
+        step2_copy: "Work through a focused information and document checklist for your filing.",
+        step3_num: "03 / REVIEW", step3_title: "Prepare for completion",
+        step3_copy: "Your information is organized for preparation and review, with questions clarified along the way.",
+        closing_title: "Make your next filing feel simpler.",
+        closing_copy: "Explore the filing services we are building around the needs of Canadian small businesses and organizations.",
+        closing_cta: "View services <span aria-hidden=\"true\">&nbsp;→</span>",
+        footer_tagline: "Corporate Tax Services", rights: "All rights reserved.",
+        disclaimer: "Simply T2 is a tax preparation service concept. Service availability, eligibility, filing deadlines, authorization, and electronic submission capabilities must be confirmed before engagement. Publication of this website does not imply that tax returns can currently be submitted electronically through this site."
+      },
+      fr: {
+        page_title: "Simply T2 | Les déclarations de revenus des sociétés, en toute simplicité",
+        meta_description: "Simply T2 offre un accompagnement accessible pour la préparation des déclarations de revenus des petites sociétés et organisations canadiennes.",
+        nav_services: "Services", nav_how: "Fonctionnement", nav_explore: "Découvrir les services",
+        eyebrow_canada: "Préparation fiscale au Canada",
+        hero_title: "Les déclarations de revenus des sociétés, <span>en toute simplicité.</span>",
+        hero_copy: "Préparation des déclarations de revenus des petites sociétés et organisations canadiennes. Des explications claires, un processus simple et un accompagnement qui facilite les démarches.",
+        hero_cta: "Découvrir nos services <span aria-hidden=\"true\">&nbsp;→</span>", hero_how: "Voir le fonctionnement",
+        trust_note: "Un accompagnement clair pour les organisations canadiennes", chip_canada: "Partout au Canada",
+        checklist: "VOTRE LISTE DE VÉRIFICATION", card_title: "Une démarche plus simple.", card_copy: "Des étapes claires. Des conseils utiles.",
+        check1: "Définir vos besoins en matière de déclaration", check2: "Rassembler les bons renseignements", check3: "Préparer les documents pour examen", chip_small: "Adapté aux petites entreprises",
+        services_eyebrow: "Nos domaines d’accompagnement", services_title: "Des services fiscaux, en toute clarté.",
+        services_copy: "Un accompagnement pour les déclarations courantes des sociétés et organisations canadiennes, avec un service adapté à votre entité et à votre période de déclaration.",
+        service_t2_title: "Déclarations fédérales T2 des sociétés",
+        service_t2_copy: "Accompagnement pour la préparation des déclarations T2 des sociétés canadiennes, y compris les déclarations sans activité, sous réserve de l’admissibilité et d’un examen.",
+        service_co17_title: "Déclarations CO-17 du Québec",
+        service_co17_copy: "Accompagnement pour la préparation des déclarations de revenus des sociétés ayant des obligations fiscales au Québec.",
+        service_t3010_title: "Déclaration T3010 des organismes de bienfaisance",
+        service_t3010_copy: "Accompagnement pour la préparation de la Déclaration de renseignements des organismes de bienfaisance enregistrés de l’ARC et des renseignements connexes.",
+        service_tp_title: "Déclaration TP-985.22-V des organismes de bienfaisance du Québec",
+        service_tp_copy: "Accompagnement pour la préparation de la déclaration de renseignements des organismes de bienfaisance enregistrés du Québec, s’il y a lieu.",
+        process_eyebrow: "Un processus simplifié", process_title: "Sachez quelle est la prochaine étape.",
+        process_copy: "Une démarche claire et guidée pour rendre la préparation fiscale plus facile à comprendre.",
+        step1_num: "01 / COMPRENDRE", step1_title: "Commencez par votre organisation",
+        step1_copy: "Précisez le type d’entité, la juridiction, la période de déclaration ainsi que la déclaration ou le service dont vous avez besoin.",
+        step2_num: "02 / PRÉPARER", step2_title: "Rassemblez et organisez",
+        step2_copy: "Suivez une liste ciblée de renseignements et de documents nécessaires à votre déclaration.",
+        step3_num: "03 / EXAMINER", step3_title: "Préparez-vous à finaliser",
+        step3_copy: "Vos renseignements sont organisés pour la préparation et l’examen, et vos questions sont clarifiées au fil du processus.",
+        closing_title: "Simplifiez votre prochaine déclaration.",
+        closing_copy: "Découvrez les services de déclaration que nous développons pour répondre aux besoins des petites entreprises et organisations canadiennes.",
+        closing_cta: "Voir les services <span aria-hidden=\"true\">&nbsp;→</span>",
+        footer_tagline: "Services fiscaux aux sociétés", rights: "Tous droits réservés.",
+        disclaimer: "Simply T2 est un concept de service de préparation fiscale. La disponibilité des services, l’admissibilité, les dates limites de production, les autorisations et les capacités de transmission électronique doivent être confirmées avant toute entente. La publication de ce site ne signifie pas que les déclarations peuvent actuellement y être transmises par voie électronique."
+      }
+    };
+    let currentLanguage = "en";
+    const toggle = document.getElementById("language-toggle");
+    function setLanguage(language) {
+      currentLanguage = language;
+      const copy = translations[language];
+      document.documentElement.lang = language === "fr" ? "fr-CA" : "en-CA";
+      document.querySelectorAll("[data-i18n]").forEach(element => {
+        const key = element.dataset.i18n;
+        if (copy[key]) element.textContent = copy[key];
+      });
+      document.querySelectorAll("[data-i18n-html]").forEach(element => {
+        const key = element.dataset.i18nHtml;
+        if (copy[key]) element.innerHTML = copy[key];
+      });
+      document.querySelector("[data-i18n-title]").textContent = copy.page_title;
+      document.querySelector("[data-i18n-meta]").content = copy.meta_description;
+      toggle.textContent = language === "en" ? "FR" : "EN";
+      toggle.lang = language === "en" ? "fr" : "en";
+      toggle.setAttribute("aria-label", language === "en" ? "Passer en français" : "Switch to English");
+    }
+    toggle.addEventListener("click", () => setLanguage(currentLanguage === "en" ? "fr" : "en"));
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
