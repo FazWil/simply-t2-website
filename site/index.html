@@ -45,6 +45,11 @@
     .nav-links { display: flex; align-items: center; gap: 30px; color: #536a7c; font-size: 14px; font-weight: 650; }
     .nav-links a { text-decoration: none; }
     .nav-links a:hover { color: var(--teal); }
+    .nav-links a.nav-cta:hover { color: white; }
+    .portal-access { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin-top: 14px; }
+    .portal-access a { color: var(--navy); font-weight: 700; text-underline-offset: 3px; }
+    .portal-access a:focus-visible, .nav-links a:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
+    .portal-note { margin-top: 8px; }
     .lang-toggle { border: 1px solid #cbdde5; border-radius: 999px; padding: 9px 13px; color: var(--navy); background: white; font: inherit; font-size: 12px; font-weight: 800; cursor: pointer; }
     .lang-toggle:hover { border-color: var(--teal); color: var(--teal); }
     .nav-cta, .button {
@@ -124,7 +129,9 @@
       .chip-one { right: 2%; }
       .chip-two { left: 2%; }
       .nav-links { gap: 15px; }
-      .nav-links a:not(.nav-cta) { display: none; }
+      .nav-links a:not(.nav-cta):not(.lang-toggle) { display: none; }
+      .nav { flex-wrap: wrap; gap: 12px; }
+      .nav-links { flex-wrap: wrap; }
       .service-grid { grid-template-columns: 1fr; }
       .how-grid { grid-template-columns: 1fr; gap: 22px; }
       .section { padding: 60px 0; }
@@ -154,7 +161,7 @@
         <button class="lang-toggle" id="language-toggle" type="button" aria-label="Passer en français" lang="fr">FR</button>
         <a href="#services" data-i18n="nav_services">Services</a>
         <a href="#how-it-works" data-i18n="nav_how">How it works</a>
-        <a class="nav-cta" href="#services" data-i18n="nav_explore">Explore services</a>
+        <a class="nav-cta" href="https://simply-t2-api-staging.simply-t2.workers.dev/portal" data-i18n="customer_login">Customer login (test)</a>
       </nav>
     </div>
   </header>
@@ -252,6 +259,13 @@
       <div><div class="footer-brand">Simply T2</div><div data-i18n="footer_tagline">Corporate Tax Services</div></div>
       <div>© <span id="year">2026</span> Simply T2. <span data-i18n="rights">All rights reserved.</span></div>
     </div>
+    <div class="shell">
+      <div class="portal-access">
+        <a href="https://simply-t2-api-staging.simply-t2.workers.dev/portal" data-i18n="customer_login">Customer login (test)</a>
+        <a href="https://simply-t2-api-staging.simply-t2.workers.dev/admin" data-i18n="admin_login">Administrator login (test)</a>
+      </div>
+      <div class="portal-note" data-i18n="portal_notice">Access for authorized testers only. Use fictitious information only.</div>
+    </div>
     <div class="shell disclaimer" data-i18n="disclaimer">Simply T2 is a tax preparation service concept. Service availability, eligibility, filing deadlines, authorization, and electronic submission capabilities must be confirmed before engagement. Publication of this website does not imply that tax returns can currently be submitted electronically through this site.</div>
   </footer>
   <script>
@@ -260,6 +274,7 @@
         page_title: "Simply T2 | Corporate tax filing, made simple",
         meta_description: "Simply T2 provides approachable Canadian corporate tax preparation for small businesses and organizations.",
         nav_services: "Services", nav_how: "How it works", nav_explore: "Explore services",
+        customer_login: "Customer login (test)", admin_login: "Administrator login (test)", portal_notice: "Access for authorized testers only. Use fictitious information only.",
         eyebrow_canada: "Canadian tax preparation",
         hero_title: "Corporate tax filing, <span>made simple.</span>",
         hero_copy: "Corporate tax preparation for Canadian small businesses and organizations. Clear guidance, a straightforward process, and support that keeps the paperwork feeling manageable.",
@@ -295,6 +310,7 @@
         page_title: "Simply T2 | Les déclarations de revenus des sociétés, en toute simplicité",
         meta_description: "Simply T2 offre un accompagnement accessible pour la préparation des déclarations de revenus des petites sociétés et organisations canadiennes.",
         nav_services: "Services", nav_how: "Fonctionnement", nav_explore: "Découvrir les services",
+        customer_login: "Connexion client (test)", admin_login: "Connexion administrateur (test)", portal_notice: "Accès réservé aux testeurs autorisés. Utilisez uniquement des renseignements fictifs.",
         eyebrow_canada: "Préparation fiscale au Canada",
         hero_title: "Les déclarations de revenus des sociétés, <span>en toute simplicité.</span>",
         hero_copy: "Préparation des déclarations de revenus des petites sociétés et organisations canadiennes. Des explications claires, un processus simple et un accompagnement qui facilite les démarches.",
