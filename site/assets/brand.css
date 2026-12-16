@@ -30,6 +30,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid #93512f; outline-offs
 .nav-links a { text-decoration: none; }
 .nav-links a:hover { color: #f0bd91; }
 .nav-links a.nav-cta:hover { color: #242322; }
+.nav-logins { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; }
+.nav-links .nav-cta-admin { background: transparent; color: #f4eae1; border: 1px solid #c98e65; }
+.nav-links a.nav-cta-admin:hover { background: #e1b18f; color: #242322; }
+@media (max-width: 420px) {
+  .nav-logins { width: 100%; }
+  .nav-logins .nav-cta { width: 100%; white-space: normal; text-align: center; }
+}
 .portal-access { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin-top: 14px; }
 .portal-access a { color: var(--charcoal); font-weight: 700; text-underline-offset: 3px; }
 .portal-access a:focus-visible, .nav-links a:focus-visible, .nav-links button:focus-visible, .brand:focus-visible { outline: 3px solid #c98e65; outline-offset: 4px; }
