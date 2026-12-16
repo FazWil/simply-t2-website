@@ -4,7 +4,7 @@ This repository contains only the public-facing static marketing website for Ste
 
 - Website source: `site/`
 - Deployment: GitHub Actions and GitHub Pages
-- The application, database schema, customer documents, and internal security material remain in the private `simply-t2` repository.
+- The application, database schema, customer documents, and internal security material remain in the separate private application repository.
 
 The root, English and French pages share the copper/charcoal stylesheet and the approved bilingual logo in `site/assets/`. The logo is stored as lossless WebP with identical RGBA pixels to the supplied PNG.
 
@@ -14,11 +14,7 @@ The root, English and French pages share the copper/charcoal stylesheet and the 
 2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 3. The workflow deploys automatically on changes to `site/` or the workflow file. You can also run it manually from **Actions → Deploy Steadwell public website → Run workflow**.
 
-The eventual public address will be:
-
-`https://fazwil.github.io/simply-t2-website/`
-
-The address becomes active after the first successful Pages deployment.
+Use the live address reported under **Settings → Pages** after deployment. Canonical and alternate-language URLs are rendered from the verified GitHub Pages base URL during deployment, so the source works across a repository rename or custom domain. Both test login buttons retain the existing verified Cloudflare staging address until a protected Steadwell custom-domain cutover is completed.
 
 ## Important
 
