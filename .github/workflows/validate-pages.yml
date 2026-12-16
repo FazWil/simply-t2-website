@@ -1,0 +1,19 @@
+name: Validate Steadwell website URL rendering (no deployment)
+on:
+  pull_request:
+    paths:
+      - "site/**"
+      - "scripts/**"
+      - ".github/workflows/deploy-pages.yml"
+      - ".github/workflows/validate-pages.yml"
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p "test_*.py"

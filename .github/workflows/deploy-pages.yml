@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "site/**"
+      - "scripts/render_pages.py"
+      - "scripts/test_render_pages.py"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
@@ -29,13 +31,21 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Configure GitHub Pages
+        id: pages
         uses: actions/configure-pages@v5
+
+      - name: Verify and render canonical and language URLs
+        env:
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          python3 -m unittest discover -s scripts -p "test_*.py"
+          python3 scripts/render_pages.py --source site --output "$RUNNER_TEMP/steadwell-pages" --base-url "$PAGES_BASE_URL"
 
       - name: Upload static site
         id: upload
         uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: ${{ runner.temp }}/steadwell-pages
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
 
       # Artifact upload can complete before its REST metadata becomes visible.
