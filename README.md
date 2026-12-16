@@ -12,7 +12,7 @@ The root, English and French pages share the copper/charcoal stylesheet and the 
 
 1. Open **Settings → Pages** in this repository.
 2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
-3. The workflow deploys automatically on changes to `site/` or the workflow file. You can also run it manually from **Actions → Deploy Simply T2 public website → Run workflow**.
+3. The workflow deploys automatically on changes to `site/` or the workflow file. You can also run it manually from **Actions → Deploy Steadwell public website → Run workflow**.
 
 The eventual public address will be:
 
