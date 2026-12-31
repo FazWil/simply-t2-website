@@ -14,7 +14,7 @@ The root, English and French pages share the copper/charcoal stylesheet and the 
 2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 3. The workflow deploys automatically on changes to `site/` or the workflow file. You can also run it manually from **Actions → Deploy Steadwell public website → Run workflow**.
 
-Use the live address reported under **Settings → Pages** after deployment. Canonical and alternate-language URLs are rendered from the verified GitHub Pages base URL during deployment, so the source works across a repository rename or custom domain. Both test login buttons retain the existing verified Cloudflare staging address until a protected Steadwell custom-domain cutover is completed.
+Use the live address reported under **Settings → Pages** after deployment. Canonical and alternate-language URLs are rendered from the verified GitHub Pages base URL during deployment, so the source works across a repository rename or custom domain. The public customer and administrator sign-in buttons are disabled until a protected production cutover is approved. Authorized synthetic testers use their separately provided access; private qualification endpoints must not be published here.
 
 ## Important
 

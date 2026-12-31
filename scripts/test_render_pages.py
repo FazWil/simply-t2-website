@@ -20,12 +20,15 @@ class PagesTests(unittest.TestCase):
                     self.assertIn(f'hreflang="en-CA" href="{base}/en/"', after)
                     self.assertIn(f'hreflang="fr-CA" href="{base}/fr/"', after)
                     self.assertIn(f'hreflang="x-default" href="{base}/"', after)
-                    for endpoint in ("/portal", "/staff/enroll"):
-                        # The script must not change the protected staging login links.
-                        self.assertEqual(
-                            before.count('href="https://simply-t2-api-staging.simply-t2.workers.dev' + endpoint + '"'),
-                            after.count('href="https://simply-t2-api-staging.simply-t2.workers.dev' + endpoint + '"'),
-                        )
+                    for html in (before, after):
+                        for retired_host in ("workers.dev", "cloudflareaccess.com", "canner.app"):
+                            self.assertNotIn(retired_host, html)
+                        for role in ("customer_login", "admin_login"):
+                            # Both nav and footer controls remain disabled until production.
+                            self.assertEqual(
+                                html.count(f'disabled data-i18n="{role}"'), 2
+                            )
+                            self.assertNotRegex(html, rf'<a[^>]+data-i18n="{role}"')
                 for asset in ("assets/brand.css", "assets/steadwell-logo.webp"):
                     self.assertEqual((SOURCE / asset).read_bytes(), (output / asset).read_bytes())
 
