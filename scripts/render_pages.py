@@ -1,7 +1,7 @@
 """Render canonical/hreflang URLs from the Pages deployment's configured base.
 
-Only the four SEO links in each page are rewritten. The verified portal
-destinations, styling, local assets and language navigation are unchanged.
+Only the four SEO links in each page are rewritten. The public portal
+availability state, styling, local assets and language navigation are unchanged.
 """
 import argparse
 import re
